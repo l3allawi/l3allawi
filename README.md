@@ -23,7 +23,7 @@ const faysal = {
   location: "Morocco 🇲🇦",
   
   education: {
-    degree: "Technicien Spécialisé en Développement Digital",
+    degree: "Technician specialized in Digital Development",
     institution: "CMC Rabat"
   },
 
